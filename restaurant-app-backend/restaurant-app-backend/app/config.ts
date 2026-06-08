@@ -1,0 +1,1 @@
+export const API_URL = "https://Localhost:5000/api";
